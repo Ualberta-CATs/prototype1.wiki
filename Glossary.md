@@ -1,4 +1,4 @@
-_TODO: Alphabetical order with letter headings.  _
+_TODO: Alphabetical order with letter headings._  
 
 **Industry user**: someone who works in the software development industry, must have a u of a affiliation.  
 **Student**: a student at the u of a. Needs a verified and valid ualberta email - currently enrolled or previously enrolled.  
