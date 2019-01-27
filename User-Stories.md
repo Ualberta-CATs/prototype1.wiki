@@ -4,11 +4,10 @@
 
 1.1 As a user, I want to have a profile <br/>
 1.2 As a user, I want to connect with other users in the opposite use class <br/>
-1.3 As a user, I want to have a login with google or linkedin <br/>
+1.3 As a student user, I will log in with only ualberta email <br/>
 1.4 As an industry user, I want to post about why I am using this app/why I want to be a mentor <br/>
 1.5 As a student user, I will verify that I am currently enrolled by clicking a checkbox. <br/>
-1.6 As a student user, I will log in with only ualberta email <br/>
-1.7 As a an industry admin, I want to be able to add and remove people from the approved list of industry users for my company <br/>
+1.6 As a an industry admin, I want to be able to add and remove people from the approved list of industry users for my company <br/>
 
 ## 2. Search
 
